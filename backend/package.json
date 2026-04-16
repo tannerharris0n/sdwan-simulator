@@ -1,0 +1,14 @@
+{
+  "name": "sdwan-simulator-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "WebSocket backend for sdwan-simulator. Mock in Phase 1, real tc netem driver in Phase 2.",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
